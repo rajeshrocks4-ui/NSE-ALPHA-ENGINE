@@ -7,11 +7,11 @@
 
 | Symbol | Segment | Sector | Setup Classification | Close | Buy Trigger | Stop Loss | Deliv % | Clean RS | Alpha Score | Est. Shares | Capital Req | R/R |
 |--------|:-------:|--------|----------------------|-------|:-----------:|-----------|:-------:|:--------:|:-----------:|:-----------:|:-----------:|:---:|
-| **ONEPOINT** | ⚡ `CASH` | General | `Double Inside Bar Squeeze` | ₹94.3 | `₹95.7` | ₹92.4 | 56.9% | 16.4 | 🟢 **81.0** | 530 | ₹49,979 | 1:5+ |
-| **INDIGO** | 🔥 `F&O` | Services | `Double Inside Bar Squeeze` | ₹5794.0 | `₹5833.6` | ₹5678.5 | 62.8% | 10.1 | 🟢 **80.0** | 8 | ₹46,352 | 1:5+ |
-| **MARICO** | 🔥 `F&O` | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹955.2 | `₹962.8` | ₹930.1 | 66.3% | 9.1 | 🟢 **80.0** | 52 | ₹49,668 | 1:5+ |
-| **HAL** | 🔥 `F&O` | Capital Goods | `NR7 Pre-Breakout Coiling` | ₹5508.0 | `₹5578.1` | ₹5425.4 | 56.2% | 8.5 | 🟢 **80.0** | 9 | ₹49,572 | 1:5+ |
-| **NYKAA** | ⚡ `CASH` | Consumer Services | `NR7 Pre-Breakout Coiling` | ₹375.6 | `₹379.3` | ₹370.0 | 57.9% | 9.9 | 🟢 **79.0** | 133 | ₹49,961 | 1:5+ |
+| **DIVISLAB** | 🔥 `F&O` | Healthcare | `NR7-Inside Bar Launchpad` | ₹12920.0 | `₹12983.9` | ₹12632.5 | 54.1% | 30.8 | 🟢 **87.0** | 3 | ₹38,760 | 1:5+ |
+| **COFORGE** | 🔥 `F&O` | Information Technology | `NR7 Pre-Breakout Coiling` | ₹2286.5 | `₹2307.2` | ₹2252.2 | 56.4% | 15.5 | 🟢 **83.0** | 21 | ₹48,016 | 1:5+ |
+| **DPABHUSHAN** | ⚡ `CASH` | General | `Double Inside Bar Squeeze` | ₹2051.2 | `₹2073.0` | ₹2015.8 | 40.0% | 23.5 | 🟢 **78.0** | 24 | ₹49,229 | 1:5+ |
+| **CONSOFINVT** | ⚡ `CASH` | General | `Double Inside Bar Squeeze` | ₹320.0 | `₹323.1` | ₹315.2 | 94.1% | 12.9 | 🟢 **78.0** | 156 | ₹49,920 | 1:5+ |
+| **MANKIND** | ⚡ `CASH` | Healthcare | `Pocket Pivot` | ₹2822.1 | `₹2845.7` | ₹2672.4 | 61.1% | 12.4 | 🟢 **76.0** | 16 | ₹45,154 | 1:5+ |
 
 ---
 ## ⚡ INSTITUTIONAL F&O DERIVATIVES RADAR
@@ -19,22 +19,22 @@
 
 | Rank | Symbol | Sector | Setup Pattern | Close | Buy Trigger | Stop Loss | Deliv % | Clean RS | Alpha Score |
 |:----:|--------|--------|---------------|-------|:-----------:|-----------|:-------:|:--------:|:-----------:|
-| 2 | **METROPOLIS** | Healthcare | `NR7-Inside Bar Launchpad` | ₹620.7 | `₹629.2` | ₹611.3 | 59.8% | 4.9 | 🟢 **81.0** |
-| 3 | **INDIGO** | Services | `Double Inside Bar Squeeze` | ₹5794.0 | `₹5833.6` | ₹5678.5 | 62.8% | 10.1 | 🟢 **80.0** |
-| 4 | **MARICO** | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹955.2 | `₹962.8` | ₹930.1 | 66.3% | 9.1 | 🟢 **80.0** |
-| 5 | **HAL** | Capital Goods | `NR7 Pre-Breakout Coiling` | ₹5508.0 | `₹5578.1` | ₹5425.4 | 56.2% | 8.5 | 🟢 **80.0** |
-| 12 | **PVRINOX** | Media Entertainment & Publication | `Pre-Breakout Base` | ₹1707.7 | `₹1728.5` | ₹1633.2 | 52.8% | 20.3 | 🟢 **75.0** |
+| 1 | **DIVISLAB** | Healthcare | `NR7-Inside Bar Launchpad` | ₹12920.0 | `₹12983.9` | ₹12632.5 | 54.1% | 30.8 | 🟢 **87.0** |
+| 2 | **COFORGE** | Information Technology | `NR7 Pre-Breakout Coiling` | ₹2286.5 | `₹2307.2` | ₹2252.2 | 56.4% | 15.5 | 🟢 **83.0** |
+| 8 | **INDHOTEL** | Consumer Services | `Inside Bar Coiling` | ₹911.4 | `₹930.1` | ₹894.3 | 59.1% | 13.3 | 🟢 **75.0** |
+| 9 | **BOSCHLTD** | Automobile and Auto Components | `NR7-Inside Bar Launchpad` | ₹58000.0 | `₹59017.8` | ₹56715.0 | 48.9% | 15.0 | 🟢 **74.0** |
+| 30 | **METROPOLIS** | Healthcare | `NR7 Pre-Breakout Coiling` | ₹621.9 | `₹629.2` | ₹612.6 | 64.1% | 3.9 | 🟢 **67.0** |
 
 ---
-## 📊 Market Regime Dashboard: DISTRIBUTION (2/13)
+## 📊 Market Regime Dashboard: DISTRIBUTION (3/13)
 > **Action:** Capital Preservation (25% position size). No aggressive buys. Raise cash.
 
 | Indicator | Value | Status |
 |-----------|-------|--------|
-| % Above 50 SMA | 43.1% | 🔴 Bearish |
-| % Above 150 SMA | 36.1% | 🔴 Bearish |
-| % Above 200 SMA | 40.9% | 🟡 Neutral |
-| 52W High / Low Ratio | 1.11 | 🟡 Neutral |
+| % Above 50 SMA | 45.8% | 🟡 Neutral |
+| % Above 150 SMA | 38.3% | 🔴 Bearish |
+| % Above 200 SMA | 41.9% | 🟡 Neutral |
+| 52W High / Low Ratio | 1.19 | 🟡 Neutral |
 
 ---
 ## 🔥 Full Conviction Watchlist (APEX & STRONG Tiers)
@@ -42,21 +42,21 @@
 
 | Rank | Symbol | Segment | Sector | Setup Pattern | Price | Stop Loss | Deliv % | Clean RS | Alpha Score |
 |:----:|--------|:-------:|--------|---------------|-------|-----------|:-------:|:--------:|:-----------:|
-| 1 | **ONEPOINT** | `CASH` | General | `Double Inside Bar Squeeze` | ₹94.3 | ₹92.4 | 56.9% | 16.4 | **81.0** |
-| 2 | **METROPOLIS** | `F&O` | Healthcare | `NR7-Inside Bar Launchpad` | ₹620.7 | ₹611.3 | 59.8% | 4.9 | **81.0** |
-| 3 | **INDIGO** | `F&O` | Services | `Double Inside Bar Squeeze` | ₹5794.0 | ₹5678.5 | 62.8% | 10.1 | **80.0** |
-| 4 | **MARICO** | `F&O` | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹955.2 | ₹930.1 | 66.3% | 9.1 | **80.0** |
-| 5 | **HAL** | `F&O` | Capital Goods | `NR7 Pre-Breakout Coiling` | ₹5508.0 | ₹5425.4 | 56.2% | 8.5 | **80.0** |
-| 6 | **NYKAA** | `CASH` | Consumer Services | `NR7 Pre-Breakout Coiling` | ₹375.6 | ₹370.0 | 57.9% | 9.9 | **79.0** |
-| 7 | **DPABHUSHAN** | `CASH` | General | `Double Inside Bar Squeeze` | ₹2040.0 | ₹2009.4 | 40.0% | 23.2 | **78.0** |
-| 8 | **NEULANDLAB** | `CASH` | Healthcare | `Inside Bar Coiling` | ₹22690.0 | ₹21939.8 | 59.1% | 5.8 | **77.0** |
-| 9 | **TOP10ADD** | `CASH` | General | `TTM Bollinger Squeeze` | ₹96.1 | ₹94.7 | 88.3% | 7.2 | **76.0** |
-| 10 | **MOTOUR** | `CASH` | General | `Double Inside Bar Squeeze` | ₹84.3 | ₹83.1 | 75.5% | 7.2 | **76.0** |
-| 11 | **GCSL** | `CASH` | General | `TTM Bollinger Squeeze` | ₹896.6 | ₹847.8 | 39.1% | 42.4 | **75.0** |
-| 12 | **PVRINOX** | `F&O` | Media Entertainment & Publication | `Pre-Breakout Base` | ₹1707.7 | ₹1633.2 | 52.8% | 20.3 | **75.0** |
-| 13 | **ACUTAAS** | `CASH` | Healthcare | `Inside Bar Coiling` | ₹4235.0 | ₹4146.2 | 50.0% | 11.8 | **75.0** |
-| 14 | **ASAHIINDIA** | `CASH` | Automobile and Auto Components | `NR7-Inside Bar Launchpad` | ₹1213.3 | ₹1193.0 | 53.7% | 10.9 | **75.0** |
-| 15 | **CIPLA** | `F&O` | Healthcare | `NR7 Pre-Breakout Coiling` | ₹1519.9 | ₹1497.1 | 62.6% | 5.4 | **74.0** |
+| 1 | **DIVISLAB** | `F&O` | Healthcare | `NR7-Inside Bar Launchpad` | ₹12920.0 | ₹12632.5 | 54.1% | 30.8 | **87.0** |
+| 2 | **COFORGE** | `F&O` | Information Technology | `NR7 Pre-Breakout Coiling` | ₹2286.5 | ₹2252.2 | 56.4% | 15.5 | **83.0** |
+| 3 | **DPABHUSHAN** | `CASH` | General | `Double Inside Bar Squeeze` | ₹2051.2 | ₹2015.8 | 40.0% | 23.5 | **78.0** |
+| 4 | **CONSOFINVT** | `CASH` | General | `Double Inside Bar Squeeze` | ₹320.0 | ₹315.2 | 94.1% | 12.9 | **78.0** |
+| 5 | **MANKIND** | `CASH` | Healthcare | `Pocket Pivot` | ₹2822.1 | ₹2672.4 | 61.1% | 12.4 | **76.0** |
+| 6 | **ISGEC** | `CASH` | General | `NR7-Inside Bar Launchpad` | ₹1011.4 | ₹995.0 | 61.7% | 5.2 | **76.0** |
+| 7 | **ETERNAL** | `CASH` | Consumer Services | `NR7-Inside Bar Launchpad` | ₹408.6 | ₹401.7 | 47.8% | 20.1 | **75.0** |
+| 8 | **INDHOTEL** | `F&O` | Consumer Services | `Inside Bar Coiling` | ₹911.4 | ₹894.3 | 59.1% | 13.3 | **75.0** |
+| 9 | **BOSCHLTD** | `F&O` | Automobile and Auto Components | `NR7-Inside Bar Launchpad` | ₹58000.0 | ₹56715.0 | 48.9% | 15.0 | **74.0** |
+| 10 | **HDFCPVTBAN** | `CASH` | General | `Inside Bar Coiling` | ₹32.6 | ₹32.1 | 75.1% | 7.7 | **74.0** |
+| 11 | **HDFCSENSEX** | `CASH` | General | `Doji EMA Squeeze` | ₹95.1 | ₹93.2 | 56.6% | 7.8 | **73.0** |
+| 12 | **ARABIAN** | `CASH` | General | `Pre-Breakout Base` | ₹150.9 | ₹138.9 | 92.9% | 36.5 | **72.0** |
+| 13 | **EIMCOELECO** | `CASH` | General | `NR7 Pre-Breakout Coiling` | ₹2861.7 | ₹2806.2 | 53.9% | 13.5 | **72.0** |
+| 14 | **SELECTIPO** | `CASH` | General | `Inside Bar Coiling` | ₹49.1 | ₹48.4 | 47.6% | 5.3 | **72.0** |
+| 15 | **HDFCBSE500** | `CASH` | General | `Inside Bar Coiling` | ₹39.0 | ₹38.4 | 53.4% | 5.2 | **72.0** |
 
 ---
 ## 📖 Pre-Breakout Execution Rules
@@ -65,4 +65,4 @@
 3. **Chandelier ATR Trailing Stop:** Trail stops at `Peak Price - (3 * ATR14)` as stock advances into Stage 2.
 4. **Breakeven Rule:** When position reaches **+8.0%**, automatically move stop loss to entry price.
 
-*Report generated: 2026-12-16 07:27 IST | Automated via GitHub Actions*
+*Report generated: 2026-12-16 22:44 IST | Automated via GitHub Actions*
