@@ -1,19 +1,19 @@
 # 🛡️ Real-Time Performance & P&L Scorecard
-> **Last Updated:** 20261216 | **Chandelier ATR Trailing Stops Active**
+> **Last Updated:** 20261217 | **Chandelier ATR Trailing Stops Active**
 
 ## Overall Portfolio Statistics
-- **Total Signal Journal Entries:** 422
-- **Currently Open Positions:** 123
-- **Closed Trade Win Rate:** 15.1% (45/299)
-- **Average Winner:** 🟢 +12.48%
-- **Average Loser:** 🔴 -4.96%
-- **Realized Risk/Reward (R/R):** 1 : 2.52
+- **Total Signal Journal Entries:** 427
+- **Currently Open Positions:** 116
+- **Closed Trade Win Rate:** 15.1% (47/311)
+- **Average Winner:** 🟢 +11.96%
+- **Average Loser:** 🔴 -4.89%
+- **Realized Risk/Reward (R/R):** 1 : 2.45
 
 ## Top 5 Active Open Runners
 | Symbol | Pattern | Entry | Current | Peak | Stop Loss | P&L % | Days |
 |--------|---------|-------|---------|------|-----------|-------|------|
-| **DIVISLAB** | NR7-Inside Bar Launchpad | ₹9664.0 | ₹12920.0 | ₹13039.0 | ₹12137.5 | 🟢 **+33.69%** | 33d |
-| **NAVINFLUOR** | NR7 Pre-Breakout Coiling | ₹8845.0 | ₹11776.0 | ₹11880.0 | ₹10906.0 | 🟢 **+33.14%** | 28d |
 | **ARABIAN** | Inside Bar Coiling | ₹113.8 | ₹150.9 | ₹156.4 | ₹142.7 | 🟢 **+32.59%** | 17d |
-| **DIVISLAB** | NR7 Pre-Breakout Coiling | ₹9945.5 | ₹12920.0 | ₹13039.0 | ₹12137.5 | 🟢 **+29.91%** | 31d |
-| **DIVISLAB** | NR7-Inside Bar Launchpad | ₹10037.5 | ₹12920.0 | ₹13039.0 | ₹12137.5 | 🟢 **+28.72%** | 29d |
+| **NAVINFLUOR** | NR7 Pre-Breakout Coiling | ₹8845.0 | ₹11689.0 | ₹11880.0 | ₹10920.4 | 🟢 **+32.15%** | 29d |
+| **DIVISLAB** | NR7-Inside Bar Launchpad | ₹9664.0 | ₹12602.0 | ₹13039.0 | ₹12137.5 | 🟢 **+30.40%** | 34d |
+| **PVRINOX** | Double Inside Bar Squeeze | ₹1327.2 | ₹1721.9 | ₹1747.0 | ₹1596.4 | 🟢 **+29.74%** | 36d |
+| **DIVISLAB** | NR7 Pre-Breakout Coiling | ₹9945.5 | ₹12602.0 | ₹13039.0 | ₹12137.5 | 🟢 **+26.71%** | 32d |
