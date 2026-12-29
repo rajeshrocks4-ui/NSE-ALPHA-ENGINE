@@ -7,11 +7,11 @@
 
 | Symbol | Segment | Sector | Setup Classification | Close | Buy Trigger | Stop Loss | Deliv % | Clean RS | Alpha Score | Est. Shares | Capital Req | R/R |
 |--------|:-------:|--------|----------------------|-------|:-----------:|-----------|:-------:|:--------:|:-----------:|:-----------:|:-----------:|:---:|
-| **DIVISLAB** | 🔥 `F&O` | Healthcare | `Inside Bar Coiling` | ₹12929.0 | `₹13066.1` | ₹12706.1 | 49.2% | 32.6 | 🟢 **87.0** | 1 | ₹12,929 | 1:5+ |
-| **GLENMARK** | 🔥 `F&O` | Healthcare | `VDU Launchpad Base` | ₹3292.8 | `₹3360.6` | ₹3030.9 | 60.7% | 14.2 | 🟢 **83.0** | 1 | ₹3,293 | 1:5+ |
-| **SHEETAL** | ⚡ `CASH` | General | `Inside Bar Coiling` | ₹408.5 | `₹410.7` | ₹398.0 | 66.7% | 33.0 | 🟢 **80.0** | 1 | ₹408 | 1:5+ |
-| **MARICO** | 🔥 `F&O` | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹950.0 | `₹963.1` | ₹931.7 | 63.9% | 7.5 | 🟢 **80.0** | 1 | ₹950 | 1:5+ |
-| **KRISHANA** | ⚡ `CASH` | General | `NR7-Inside Bar Launchpad` | ₹247.2 | `₹248.5` | ₹240.9 | 60.1% | 25.2 | 🟢 **78.0** | 1 | ₹247 | 1:5+ |
+| **MARICO** | 🔥 `F&O` | Fast Moving Consumer Goods | `Double Inside Bar Squeeze` | ₹958.4 | `₹960.8` | ₹941.0 | 57.7% | 8.2 | 🟢 **80.0** | 1 | ₹958 | 1:5+ |
+| **DPABHUSHAN** | ⚡ `CASH` | General | `NR7-Inside Bar Launchpad` | ₹2007.4 | `₹2024.0` | ₹1930.4 | 40.0% | 21.4 | 🟢 **78.0** | 1 | ₹2,007 | 1:5+ |
+| **ANTHEM** | ⚡ `CASH` | Healthcare | `TTM Bollinger Squeeze` | ₹1067.9 | `₹1082.2` | ₹1013.9 | 64.3% | 10.0 | 🟢 **78.0** | 1 | ₹1,068 | 1:5+ |
+| **HDFCNIFBAN** | ⚡ `CASH` | General | `Doji EMA Squeeze` | ₹65.2 | `₹66.5` | ₹64.0 | 96.9% | 5.1 | 🟢 **76.0** | 1 | ₹65 | 1:5+ |
+| **MANKIND** | ⚡ `CASH` | Healthcare | `TTM Bollinger Squeeze` | ₹2840.8 | `₹2866.6` | ₹2729.2 | 48.9% | 7.5 | 🟢 **74.0** | 1 | ₹2,841 | 1:5+ |
 
 ---
 ## ⚡ INSTITUTIONAL F&O DERIVATIVES RADAR
@@ -19,11 +19,11 @@
 
 | Rank | Symbol | Sector | Setup Pattern | Close | Buy Trigger | Stop Loss | Deliv % | Clean RS | Alpha Score |
 |:----:|--------|--------|---------------|-------|:-----------:|-----------|:-------:|:--------:|:-----------:|
-| 1 | **DIVISLAB** | Healthcare | `Inside Bar Coiling` | ₹12929.0 | `₹13066.1` | ₹12706.1 | 49.2% | 32.6 | 🟢 **87.0** |
-| 2 | **GLENMARK** | Healthcare | `VDU Launchpad Base` | ₹3292.8 | `₹3360.6` | ₹3030.9 | 60.7% | 14.2 | 🟢 **83.0** |
-| 4 | **MARICO** | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹950.0 | `₹963.1` | ₹931.7 | 63.9% | 7.5 | 🟢 **80.0** |
-| 17 | **EICHERMOT** | Automobile and Auto Components | `TTM Bollinger Squeeze` | ₹8335.0 | `₹8441.9` | ₹8118.1 | 44.7% | 6.1 | 🟢 **72.0** |
-| 18 | **LAURUSLABS** | Healthcare | `Pre-Breakout Base` | ₹2916.0 | `₹2937.2` | ₹2682.7 | 38.8% | 25.1 | 🟢 **71.0** |
+| 1 | **MARICO** | Fast Moving Consumer Goods | `Double Inside Bar Squeeze` | ₹958.4 | `₹960.8` | ₹941.0 | 57.7% | 8.2 | 🟢 **80.0** |
+| 4 | **APOLLOHOSP** | Healthcare | `Double Inside Bar Squeeze` | ₹9483.5 | `₹9669.3` | ₹9341.2 | 48.7% | 4.8 | 🟢 **77.0** |
+| 8 | **KALYANKJIL** | Consumer Durables | `NR7 Pre-Breakout Coiling` | ₹713.9 | `₹729.0` | ₹701.7 | 24.4% | 17.9 | 🟢 **72.0** |
+| 9 | **M&M** | Automobile and Auto Components | `Doji EMA Squeeze` | ₹3452.0 | `₹3517.3` | ₹3390.1 | 59.0% | 6.3 | 🟢 **72.0** |
+| 13 | **JSWSTEEL** | Metals & Mining | `NR7 Pre-Breakout Coiling` | ₹1309.9 | `₹1328.7` | ₹1285.9 | 56.2% | 2.4 | 🟢 **71.0** |
 
 ---
 ## 📊 Market Regime Dashboard: BEAR (0/13)
@@ -31,10 +31,10 @@
 
 | Indicator | Value | Status |
 |-----------|-------|--------|
-| % Above 50 SMA | 35.4% | 🔴 Bearish |
-| % Above 150 SMA | 31.7% | 🔴 Bearish |
-| % Above 200 SMA | 35.8% | 🔴 Bearish |
-| 52W High / Low Ratio | 0.84 | 🟡 Neutral |
+| % Above 50 SMA | 35.5% | 🔴 Bearish |
+| % Above 150 SMA | 31.9% | 🔴 Bearish |
+| % Above 200 SMA | 35.9% | 🔴 Bearish |
+| 52W High / Low Ratio | 0.91 | 🟡 Neutral |
 
 ---
 ## 🔥 Full Conviction Watchlist (APEX & STRONG Tiers)
@@ -42,21 +42,21 @@
 
 | Rank | Symbol | Segment | Sector | Setup Pattern | Price | Stop Loss | Deliv % | Clean RS | Alpha Score |
 |:----:|--------|:-------:|--------|---------------|-------|-----------|:-------:|:--------:|:-----------:|
-| 1 | **DIVISLAB** | `F&O` | Healthcare | `Inside Bar Coiling` | ₹12929.0 | ₹12706.1 | 49.2% | 32.6 | **87.0** |
-| 2 | **GLENMARK** | `F&O` | Healthcare | `VDU Launchpad Base` | ₹3292.8 | ₹3030.9 | 60.7% | 14.2 | **83.0** |
-| 3 | **SHEETAL** | `CASH` | General | `Inside Bar Coiling` | ₹408.5 | ₹398.0 | 66.7% | 33.0 | **80.0** |
-| 4 | **MARICO** | `F&O` | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹950.0 | ₹931.7 | 63.9% | 7.5 | **80.0** |
-| 5 | **NEULANDLAB** | `CASH` | Healthcare | `NR7-Inside Bar Launchpad` | ₹23675.0 | ₹22601.4 | 51.8% | 6.7 | **79.0** |
-| 6 | **KRISHANA** | `CASH` | General | `NR7-Inside Bar Launchpad` | ₹247.2 | ₹240.9 | 60.1% | 25.2 | **78.0** |
-| 7 | **APLLTD** | `CASH` | Healthcare | `VDU Launchpad Base` | ₹1176.0 | ₹1081.9 | 49.2% | 12.7 | **77.0** |
-| 8 | **ACUTAAS** | `CASH` | Healthcare | `Inside Bar Coiling` | ₹4540.0 | ₹4422.8 | 47.0% | 13.7 | **76.0** |
-| 9 | **ALIVUS** | `CASH` | Healthcare | `Inside Bar Coiling` | ₹1499.9 | ₹1472.6 | 47.9% | 8.1 | **76.0** |
-| 10 | **PGIL** | `CASH` | Textiles | `NR7 Pre-Breakout Coiling` | ₹1729.7 | ₹1703.8 | 38.3% | 18.2 | **75.0** |
-| 11 | **ANTHEM** | `CASH` | Healthcare | `NR7-Inside Bar Launchpad` | ₹1068.2 | ₹1045.8 | 60.6% | 8.6 | **75.0** |
-| 12 | **HONASA** | `CASH` | Fast Moving Consumer Goods | `NR7-Inside Bar Launchpad` | ₹575.3 | ₹561.2 | 58.3% | 8.3 | **75.0** |
-| 13 | **MANKIND** | `CASH` | Healthcare | `TTM Bollinger Squeeze` | ₹2810.0 | ₹2721.9 | 47.5% | 6.3 | **74.0** |
-| 14 | **MSUMI** | `CASH` | Automobile and Auto Components | `TTM Bollinger Squeeze` | ₹42.1 | ₹40.8 | 56.7% | 5.4 | **74.0** |
-| 15 | **MASTER** | `CASH` | General | `VDU Launchpad Base` | ₹543.7 | ₹500.2 | 96.2% | 12.9 | **72.0** |
+| 1 | **MARICO** | `F&O` | Fast Moving Consumer Goods | `Double Inside Bar Squeeze` | ₹958.4 | ₹941.0 | 57.7% | 8.2 | **80.0** |
+| 2 | **DPABHUSHAN** | `CASH` | General | `NR7-Inside Bar Launchpad` | ₹2007.4 | ₹1930.4 | 40.0% | 21.4 | **78.0** |
+| 3 | **ANTHEM** | `CASH` | Healthcare | `TTM Bollinger Squeeze` | ₹1067.9 | ₹1013.9 | 64.3% | 10.0 | **78.0** |
+| 4 | **APOLLOHOSP** | `F&O` | Healthcare | `Double Inside Bar Squeeze` | ₹9483.5 | ₹9341.2 | 48.7% | 4.8 | **77.0** |
+| 5 | **KPRMILL** | `CASH` | Textiles | `NR7 Pre-Breakout Coiling` | ₹1235.0 | ₹1209.6 | 62.6% | 1.5 | **77.0** |
+| 6 | **HDFCNIFBAN** | `CASH` | General | `Doji EMA Squeeze` | ₹65.2 | ₹64.0 | 96.9% | 5.1 | **76.0** |
+| 7 | **MANKIND** | `CASH` | Healthcare | `TTM Bollinger Squeeze` | ₹2840.8 | ₹2729.2 | 48.9% | 7.5 | **74.0** |
+| 8 | **KALYANKJIL** | `F&O` | Consumer Durables | `NR7 Pre-Breakout Coiling` | ₹713.9 | ₹701.7 | 24.4% | 17.9 | **72.0** |
+| 9 | **M&M** | `F&O` | Automobile and Auto Components | `Doji EMA Squeeze` | ₹3452.0 | ₹3390.1 | 59.0% | 6.3 | **72.0** |
+| 10 | **HDFCSENSEX** | `CASH` | General | `Double Inside Bar Squeeze` | ₹93.3 | ₹91.9 | 54.6% | 5.4 | **72.0** |
+| 11 | **NYKAA** | `CASH` | Consumer Services | `Double Inside Bar Squeeze` | ₹377.0 | ₹371.3 | 58.2% | 7.1 | **71.0** |
+| 12 | **NEULANDLAB** | `CASH` | Healthcare | `VDU Launchpad Base` | ₹23380.0 | ₹22196.3 | 52.9% | 6.5 | **71.0** |
+| 13 | **JSWSTEEL** | `F&O` | Metals & Mining | `NR7 Pre-Breakout Coiling` | ₹1309.9 | ₹1285.9 | 56.2% | 2.4 | **71.0** |
+| 14 | **ALIVUS** | `CASH` | Healthcare | `VDU Launchpad Base` | ₹1510.3 | ₹1425.3 | 54.5% | 8.2 | **70.0** |
+| 15 | **MINDACORP** | `CASH` | Automobile and Auto Components | `NR7-Inside Bar Launchpad` | ₹820.2 | ₹791.2 | 43.2% | 6.2 | **70.0** |
 
 ---
 ## 📖 Pre-Breakout Execution Rules
@@ -65,4 +65,4 @@
 3. **Chandelier ATR Trailing Stop:** Trail stops at `Peak Price - (3 * ATR14)` as stock advances into Stage 2.
 4. **Breakeven Rule:** When position reaches **+8.0%**, automatically move stop loss to entry price.
 
-*Report generated: 2026-12-29 00:17 IST | Automated via GitHub Actions*
+*Report generated: 2026-12-29 21:55 IST | Automated via GitHub Actions*
